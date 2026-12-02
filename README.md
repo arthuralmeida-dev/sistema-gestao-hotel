@@ -21,6 +21,17 @@ Trabalho de Banco de Dados I - Sistema básico de gestão de hotel com Java, JDB
 - Java JDK 11 ou superior
 - PostgreSQL
 
+## 0. Baixar o projeto
+
+**Com Git** (no terminal):
+
+```
+git clone https://github.com/arthuralmeida-dev/sistema-gestao-hotel.git
+cd sistema-gestao-hotel
+```
+
+**Sem Git:** na página do repositório, clique no botão verde **Code > Download ZIP** e extraia o arquivo.
+
 ## 1. Criar o banco de dados
 
 No pgAdmin:
