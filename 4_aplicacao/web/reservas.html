@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel - Reservas e Check-in</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestão de Hotel</h1>
+        <nav>
+            <a href="index.html">Painel</a>
+            <a href="cadastros.html">Cadastros</a>
+            <a href="reservas.html">Reservas e Check-in</a>
+            <a href="conta.html">Conta do Hóspede</a>
+            <a href="mensal.html">Hospedagens do Mês</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Nova reserva</h2>
+            <form id="formReserva">
+                <label>Hóspede <select name="id_hospede" id="selectHospede" required></select></label>
+                <label>Quarto <select name="id_quarto" id="selectQuarto" required></select></label>
+                <label>Recepcionista <select name="id_recepcionista" id="selectRecepcionista" required></select></label>
+                <label>Entrada <input type="date" name="data_entrada" required></label>
+                <label>Saída <input type="date" name="data_saida" required></label>
+                <button type="submit">Reservar</button>
+            </form>
+            <p id="mensagemReserva" class="mensagem"></p>
+        </section>
+
+        <section>
+            <h2>Check-in</h2>
+            <form id="formCheckin">
+                <label>Reserva <select name="id_reserva" id="selectReserva" required></select></label>
+                <label>Recepcionista <select name="id_recepcionista" id="selectRecepcionistaCheckin" required></select></label>
+                <button type="submit">Fazer check-in</button>
+            </form>
+            <p id="mensagemCheckin" class="mensagem"></p>
+        </section>
+
+        <section>
+            <h2>Reservas aguardando check-in</h2>
+            <table id="tabelaAguardando"></table>
+        </section>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/reservas.js"></script>
+</body>
+</html>

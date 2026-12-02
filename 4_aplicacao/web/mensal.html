@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel - Hospedagens do Mês</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestão de Hotel</h1>
+        <nav>
+            <a href="index.html">Painel</a>
+            <a href="cadastros.html">Cadastros</a>
+            <a href="reservas.html">Reservas e Check-in</a>
+            <a href="conta.html">Conta do Hóspede</a>
+            <a href="mensal.html">Hospedagens do Mês</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Hospedagens (check-ins) do mês</h2>
+            <form id="formMes">
+                <label>Mês <input type="number" id="mes" min="1" max="12" required></label>
+                <label>Ano <input type="number" id="ano" min="2000" max="2100" required></label>
+                <button type="submit">Pesquisar</button>
+            </form>
+            <p id="quantidade" class="mensagem"></p>
+            <table id="tabelaMensal"></table>
+        </section>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/mensal.js"></script>
+</body>
+</html>

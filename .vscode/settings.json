@@ -1,0 +1,5 @@
+{
+    "java.project.sourcePaths": ["4_aplicacao/src"],
+    "java.project.outputPath": "4_aplicacao/bin",
+    "java.project.referencedLibraries": ["4_aplicacao/lib/**/*.jar"]
+}

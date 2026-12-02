@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel - Conta do Hóspede</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestão de Hotel</h1>
+        <nav>
+            <a href="index.html">Painel</a>
+            <a href="cadastros.html">Cadastros</a>
+            <a href="reservas.html">Reservas e Check-in</a>
+            <a href="conta.html">Conta do Hóspede</a>
+            <a href="mensal.html">Hospedagens do Mês</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Selecionar hospedagem</h2>
+            <label>Hospedagem <select id="selectHospedagem"></select></label>
+        </section>
+
+        <div id="areaConta" hidden>
+            <section>
+                <h2>Estadia</h2>
+                <table class="resumo">
+                    <tr><th>Hóspede</th><td id="hospede"></td></tr>
+                    <tr><th>Quarto</th><td id="quarto"></td></tr>
+                    <tr><th>Check-in</th><td id="checkin"></td></tr>
+                    <tr><th>Check-out</th><td id="checkout"></td></tr>
+                    <tr><th>Diárias aplicadas</th><td id="diarias"></td></tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Consumos extras</h2>
+                <form id="formConsumo">
+                    <label>Produto <select name="id_produto" id="selectProduto" required></select></label>
+                    <label>Quantidade <input type="number" name="quantidade" min="1" value="1" required></label>
+                    <button type="submit">Lançar consumo</button>
+                </form>
+                <p id="mensagemConsumo" class="mensagem"></p>
+                <table id="tabelaConsumos"></table>
+            </section>
+
+            <section>
+                <h2>Total a pagar</h2>
+                <table class="resumo">
+                    <tr><th>Subtotal diárias</th><td id="totalDiarias"></td></tr>
+                    <tr><th>Subtotal consumos</th><td id="totalConsumos"></td></tr>
+                    <tr><th>Total</th><td id="totalGeral" class="total"></td></tr>
+                </table>
+            </section>
+
+            <section id="areaCheckout">
+                <h2>Check-out</h2>
+                <form id="formCheckout">
+                    <label>Recepcionista <select name="id_recepcionista" id="selectRecepcionista" required></select></label>
+                    <button type="submit" class="botao-vermelho">Fazer check-out</button>
+                </form>
+                <p id="mensagemCheckout" class="mensagem"></p>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/comum.js"></script>
+    <script src="js/conta.js"></script>
+</body>
+</html>
