@@ -1,7 +1,9 @@
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
+import java.awt.Desktop;
 import java.io.IOException;
 import java.net.InetSocketAddress;
+import java.net.URI;
 import java.util.Map;
 
 public class Servidor {
@@ -12,12 +14,20 @@ public class Servidor {
     private static HospedagemDAO hospedagemDAO = new HospedagemDAO();
     private static ConsumoDAO consumoDAO = new ConsumoDAO();
 
-    public static void main(String[] args) throws IOException {
+    public static void main(String[] args) throws Exception {
         HttpServer servidor = HttpServer.create(new InetSocketAddress(8080), 0);
         servidor.createContext("/", Servidor::paginas);
         servidor.createContext("/api/", Servidor::api);
         servidor.start();
-        System.out.println("Servidor iniciado em http://localhost:8080");
+
+        System.out.println("=========================================");
+        System.out.println(" Servidor iniciado!");
+        System.out.println(" Abra no navegador: http://localhost:8080");
+        System.out.println("=========================================");
+
+        if (Desktop.isDesktopSupported()) {
+            Desktop.getDesktop().browse(new URI("http://localhost:8080"));
+        }
     }
 
     private static void paginas(HttpExchange troca) throws IOException {
